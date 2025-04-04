@@ -2,6 +2,8 @@
 Making the JSON Data easier to read  
 Adding a search for Data feature  
 Color improvements  
+Completing the Astronomy option  
+Adding a Marine Option    
 
 ### What is done
 Actual main code  
